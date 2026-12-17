@@ -10,3 +10,8 @@ The checks at the bottom will tell you which ones you got right.
 def add(a, b):
     """Return the sum of a and b."""
     return a + B
+
+
+def subtract(a, b):
+    """Return a minus b."""
+    return a-b
